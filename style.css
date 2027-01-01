@@ -1,0 +1,23 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial; }
+header { display:flex; justify-content:space-between; padding:20px 40px; background:#111; color:white; }
+header a { color:white; text-decoration:none; margin-left:20px; }
+.hero { 
+  text-align:center; 
+  padding:100px 20px; 
+  color:white;
+  background: linear-gradient(-45deg, #007bff, #00c6ff, #111, #007bff);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.cards { display:flex; gap:20px; padding:40px; justify-content:center; }
+.card { border:1px solid #ddd; padding:20px; width:250px; text-align:center; }
+.form-section { text-align:center; padding:40px; }
+.form-section input { padding:10px; margin:5px; }
+.form-section button { padding:10px 20px; background:#111; color:white; border:none; }
+footer { text-align:center; padding:20px; background:#111; color:white; }
